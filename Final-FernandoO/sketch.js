@@ -264,7 +264,7 @@ function drawButton(x, label, name) {
 }
 
 // Mouse Button Controls
-// Mouse Button Controls
+
 function mousePressed() {
 
   // Disable buttons during welcome message
@@ -304,7 +304,7 @@ else if (mouseX >= 300 && mouseX <= 340 &&
   userStartAudio();
 
   //Reference:  https://v1.p5js.org/reference/p5.SoundFile/play/
-  
+
   if (!song.isPlaying()) {
     song.play(0, 1, 1, tapePosition, song.duration() - tapePosition);
   }
